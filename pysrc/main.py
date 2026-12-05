@@ -6,11 +6,15 @@ import os, shutil
 # define the vars up here.
 JERUSALEM = ZoneInfo("Asia/Jerusalem")
 YEAR = 2027
-# SOURCE_FILE = "pysrc/source.old.txt" # one course code per line
-SOURCE_FILE = "prod/SoureFiles/530-1010-mathematics-single.list" # one course code per line
+SOURCE_FILE = "pysrc/source.old.txt" # one course code per line
+# SOURCE_FILE = "prod/SoureFiles/530-1010-mathematics-single.list" # one course code per line
 # SOURCE_FILE = "pysrc/source" # one course code per line
-OUTPUT_FILE = "HUJI_Exams_"+"530-1010-"+str(YEAR)+".ics"
-# OUTPUT_FILE = "HUJI_Exams_"+str(YEAR)+".ics"
+
+
+# OUTPUT_FILE = "HUJI_Exams_"+"530-1010-"+str(YEAR)+".ics"
+
+
+OUTPUT_FILE = "HUJI_Exams_"+str(YEAR)+".ics"
 # OUTPUT_FILE = "HUJI_Exams_evenpina"+str(YEAR)+".ics"
 
 
